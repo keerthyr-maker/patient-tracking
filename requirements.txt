@@ -1,0 +1,7 @@
+streamlit
+pandas
+altair
+mysql-connector-python
+pymongo
+python-dotenv
+Faker
